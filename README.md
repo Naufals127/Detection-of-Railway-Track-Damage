@@ -31,7 +31,13 @@ Proyek ini mengklasifikasikan citra rel kereta api ke dalam dua kelas, yaitu rus
 - Menjelaskan dasar keputusan model deep learning melalui Grad-CAM.
 
 ## Struktur Repository
+```text
 ├── data/                  # Dataset citra rel (atau tautan unduhan)
 ├── notebooks/             # Notebook eksplorasi, pelatihan, dan evaluasi         
 ├── results/               # Model terbaik (.pth dan .pkl)
 └── README.md
+```
+
+## Lisensi
+
+Proyek ini dikembangkan untuk tujuan pendidikan dan penelitian.
