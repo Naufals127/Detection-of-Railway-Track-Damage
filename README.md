@@ -2,8 +2,11 @@
 Machine-Learning-Project
 ---
 Judul Penelitian: Deteksi Kerusakan Rel Kereta Api Menggunakan Pendekatan Ensemble Transfer Learning (ResNet50 & EfficientNet-B0) dan Klasifikasi Machine Learning (SVM & Random Forest) Berbasis Soft Voting
+
 Author: Sholikin & Naufal Shalih
+
 Link Dataset: https://www.kaggle.com/datasets/salmaneunus/railway-track-fault-detection
+
 ---
 
 ## Gambaran Umum Proyek
@@ -28,7 +31,6 @@ Proyek ini mengklasifikasikan citra rel kereta api ke dalam dua kelas, yaitu rus
 - Menjelaskan dasar keputusan model deep learning melalui Grad-CAM.
 
 ## Struktur Repository
-.
 ├── data/                  # Dataset citra rel (atau tautan unduhan)
 ├── notebooks/             # Notebook eksplorasi, pelatihan, dan evaluasi         
 ├── results/               # Model terbaik (.pth dan .pkl)
